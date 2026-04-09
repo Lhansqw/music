@@ -1,6 +1,6 @@
 # AudioFlow Premium 
 
-![Premium Music Experience](https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=1200&auto=format&fit=crop)
+![Premium Music Experience](https://imgs.search.brave.com/aVBoIT-8ZgMzKzkUDpI7-FwU7qbZjxUpxaltv33fdPM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLmVi/YXlpbWcuY29tL3Ro/dW1icy9pbWFnZXMv/Zy9xUThBQWVTd2JP/Tm8tcmFjL3MtbDQw/MC53ZWJw)
 
 **AudioFlow** es un reproductor de música moderno diseñado con una estética de **Glassmorphism** de alta gama, ofreciendo una experiencia visual fluida y minimalista.
 
