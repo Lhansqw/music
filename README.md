@@ -1,4 +1,4 @@
-# AudioFlow Premium 🎵
+# AudioFlow Premium 
 
 ![Premium Music Experience](https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?q=80&w=1200&auto=format&fit=crop)
 
@@ -6,13 +6,13 @@
 
 ## ✨ Características Principales
 
-- 💎 **Diseño Premium**: Interfaz basada en Glassmorphism con efectos de desenfoque y gradientes dinámicos en tonos púrpura.
-- 📀 **Vinilo Animado**: La carátula del álbum gira suavemente como un disco de vinilo cuando la música está sonando.
-- 📂 **Sistema de Cola (Queue)**: Añade canciones dinámicamente a tu cola de reproducción con un solo clic.
-- 📱 **Totalmente Responsivo**: Optimizado para dispositivos móviles y escritorio.
-- ⚡ **Tecnología Moderna**: Construido con Vite, TypeScript y CSS puro (Vanilla).
+-  **Diseño Premium**: Interfaz basada en Glassmorphism con efectos de desenfoque y gradientes dinámicos en tonos púrpura.
+-  **Vinilo Animado**: La carátula del álbum gira suavemente como un disco de vinilo cuando la música está sonando.
+-  **Sistema de Cola (Queue)**: Añade canciones dinámicamente a tu cola de reproducción con un solo clic.
+-  **Totalmente Responsivo**: Optimizado para dispositivos móviles y escritorio.
+-  **Tecnología Moderna**: Construido con Vite, TypeScript y CSS puro (Vanilla).
 
-## 🚀 Instalación y Uso
+##  Instalación y Uso
 
 1. **Clonar el repositorio:**
    ```bash
@@ -42,7 +42,7 @@
 - `src/style.css`: Sistema de diseño y animaciones.
 - `src/DoublyLinkedList.ts`: Estructura de datos para la gestión de la lista de reproducción.
 
-## 🎨 Personalización
+##  Personalización
 
 Para añadir más música, simplemente edita el archivo `src/data/songs.ts` siguiendo la estructura de la interfaz `SongMetadata`.
 
