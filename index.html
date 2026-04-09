@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AudioFlow Premium - Purple Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app">
+      <div class="glass-container">
+        <header>
+          <h1>Audio<span>Flow</span></h1>
+          <div class="status-badge">Elite Audio</div>
+        </header>
+
+        <main class="player-main">
+          <div class="cover-art-container">
+            <div id="cover-art" class="cover-art">
+              <!-- Glow and center hole handled by CSS -->
+            </div>
+          </div>
+
+          <div class="track-info">
+            <h2 id="song-title">Cargando...</h2>
+            <p id="song-artist">Por favor espera</p>
+          </div>
+
+          <div class="progress-container">
+            <div class="time-stamps">
+              <span id="current-time">0:00</span>
+              <span id="duration">0:00</span>
+            </div>
+            <div class="progress-bar" id="progress-bar">
+              <div class="progress-fill" id="progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="controls">
+            <button id="prev-btn" class="ctrl-btn secondary" aria-label="Anterior">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+            </button>
+            <button id="play-pause-btn" class="ctrl-btn primary" aria-label="Reproducir">
+              <svg id="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v14l11-7-11-7z"/></svg>
+              <svg id="pause-icon" viewBox="0 0 24 24" fill="currentColor" class="hidden"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            </button>
+            <button id="next-btn" class="ctrl-btn secondary" aria-label="Siguiente">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+            </button>
+          </div>
+        </main>
+
+        <aside class="playlist-panel">
+          <h3>Explorar Biblioteca</h3>
+          <ul id="playlist-items">
+            <!-- Items populated by JS -->
+          </ul>
+        </aside>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+    <audio id="audio-player"></audio>
+  </body>
+</html>
